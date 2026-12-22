@@ -1,54 +1,6 @@
 import React from 'react';
-import { Milestone, Calendar, ArrowUpRight } from 'lucide-react';
-
-interface MilestoneItem {
-  period: string;
-  badge?: string;
-  title: string;
-  role: string;
-  details: string;
-}
-
-const MILESTONES: MilestoneItem[] = [
-  {
-    period: '2024 — Present',
-    badge: 'Current Focus',
-    title: 'Edapt × IIT Madras Pravartak',
-    role: 'GenAI Educator & Product Manager',
-    details: 'Collaborating on the Applied AI Mastery Program at IIT Madras Pravartak. Mentoring professionals and founders in generative AI workflows, agentic automation, and building responsibly with LLMs.',
-  },
-  {
-    period: '2022 — Present',
-    title: 'Pelago Consultants',
-    role: 'Founding Partner',
-    details: 'Modernizing tax, finance, and corporate compliance operations through automated workflows, client portals, and streamlined digital systems.',
-  },
-  {
-    period: '2021 — Present',
-    title: 'CLAPS Learn',
-    role: 'Co-Founder & Operations Lead',
-    details: 'Pioneered custom curriculum pathways and operational systems for a personalized EdTech network operating across multiple cities.',
-  },
-  {
-    period: '2023 — 2025',
-    title: 'Desgro Creatives',
-    role: 'Technology Consultant',
-    details: 'Structured technical execution for high-touch digital brand experiences, design systems, and creative campaigns.',
-  },
-  {
-    period: '2021 — 2023',
-    badge: 'UGC NET',
-    title: 'Pondicherry University',
-    role: 'MBA — Operations & Marketing',
-    details: 'Rigorous studies in operational research, supply chains, and consumer behavior. Qualified UGC NET (Assistant Professor eligibility in Management).',
-  },
-  {
-    period: '2016 — 2020',
-    title: 'University of Calicut',
-    role: 'B.Sc Computer Science',
-    details: 'Formed core foundations in algorithms, data structures, systems programming, and web architecture.',
-  },
-];
+import portfolio from '../../../content/portfolio.json';
+const MILESTONES = portfolio.journey;
 
 export const JourneySection: React.FC = () => {
   return (
@@ -59,7 +11,7 @@ export const JourneySection: React.FC = () => {
           A winding path, a curious mind.
         </h2>
         <p className="text-xs md:text-sm opacity-80 leading-relaxed">
-          A non-linear journey from computer science to operations, business strategy, and educating the next generation of builders in GenAI.
+          From computer science to operations, education, and hands-on product development.
         </p>
       </div>
 
@@ -75,11 +27,6 @@ export const JourneySection: React.FC = () => {
               <span className="font-mono text-[11px] font-bold tracking-wider text-amber-800 dark:text-amber-300">
                 {m.period}
               </span>
-              {m.badge && (
-                <span className="text-[10px] font-mono font-bold px-2 py-0.2 bg-blue-100 text-blue-800 dark:bg-blue-900/50 dark:text-blue-300 rounded-full">
-                  {m.badge}
-                </span>
-              )}
             </div>
 
             {/* Title & Role */}
@@ -97,6 +44,7 @@ export const JourneySection: React.FC = () => {
           </div>
         ))}
       </div>
+      <section><h3 className="font-handwriting">Also studied</h3>{portfolio.educationAdditional.map(e => <p key={e.title} className="section-description">{e.degree}, {e.title} ({e.period})</p>)}</section>
     </div>
   );
 };

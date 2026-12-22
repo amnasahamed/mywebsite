@@ -1,0 +1,326 @@
+{
+  "updated": "December 2026",
+  "profile": {
+    "name": "Amnas Ahamed",
+    "headline": "I build things that make life easier.",
+    "intro": "I’m a founder and product builder in Kozhikode, Kerala. I work across education, digital experiences and business systems, turning the problems I encounter into practical products.",
+    "location": "Kozhikode, Kerala, India",
+    "nowTitle": "Education, useful AI & better workflows",
+    "nowText": "At Claps Learn, I work on technology for personalized education. Through Base of Stars, I build practical software and automation. My recent projects explore teacher tools, creative experiences, document workflows and applied AI.",
+    "focus": [
+      {
+        "title": "Education",
+        "body": "One-to-one learning, tools for educators, and practical AI skills.",
+        "tab": "ventures"
+      },
+      {
+        "title": "Product building",
+        "body": "From mobile-first interfaces to products people can actually use.",
+        "tab": "projects"
+      },
+      {
+        "title": "Business systems",
+        "body": "Making operations simpler through software, automation and useful intelligence.",
+        "tab": "ventures"
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": "teachup",
+      "title": "TeachUp",
+      "category": "Education",
+      "status": "Course",
+      "summary": "Practical online teaching and AI skills for Malayalam-speaking educators.",
+      "detail": "A learning experience focused on helping teachers prepare lessons, use digital teaching tools and practice online classroom workflows.",
+      "tags": [
+        "Teacher development",
+        "Malayalam",
+        "Applied AI"
+      ],
+      "url": "https://teachup.in/",
+      "linkLabel": "Explore TeachUp",
+      "visual": "teachup"
+    },
+    {
+      "id": "invitestory",
+      "title": "InviteStory",
+      "category": "Digital experiences",
+      "status": "Live product",
+      "summary": "Personalized digital wedding invitations, designed to be shared as a link.",
+      "detail": "Bringing invitations, photos, celebrations, directions and guest replies together in a thoughtful digital experience.",
+      "tags": [
+        "Digital weddings",
+        "Creative technology",
+        "Mobile first"
+      ],
+      "url": "https://www.invitestory.in/",
+      "linkLabel": "Explore the invitations",
+      "visual": "invitestory"
+    },
+    {
+      "id": "clapsboard",
+      "title": "ClapsBoard",
+      "category": "Education",
+      "status": "Live tool",
+      "summary": "A mobile-first whiteboard that lets educators stay visible while teaching.",
+      "detail": "An infinite canvas with drawing tools and picture-in-picture camera, inspired by a real frustration with mobile screen sharing.",
+      "tags": [
+        "PiP camera",
+        "Interactive canvas",
+        "Mobile first"
+      ],
+      "url": "https://app.clapsboard.com/",
+      "linkLabel": "Open ClapsBoard",
+      "visual": "clapsboard"
+    },
+    {
+      "id": "neatcv",
+      "title": "NeatCV Studio",
+      "category": "Business tools",
+      "status": "Software project",
+      "summary": "A CV design gallery and document-production workspace.",
+      "detail": "A mobile-friendly picker and editing workflow with a live layout preview, structured sections, and PDF output. AI-assisted changes are designed for human review.",
+      "tags": [
+        "Document design",
+        "Live preview",
+        "Workflow"
+      ],
+      "url": "https://github.com/amnasahamed/new-neatcv",
+      "linkLabel": "View project code",
+      "visual": "neatcv"
+    },
+    {
+      "id": "closelist",
+      "title": "CloseList",
+      "category": "Digital experiences",
+      "status": "iOS",
+      "summary": "Send personalized WhatsApp invitations and keep track of your guest list.",
+      "detail": "An on-device workflow for writing personal messages and working through an invitation list without losing your place.",
+      "tags": [
+        "iOS",
+        "On-device",
+        "WhatsApp"
+      ],
+      "url": "/closelist",
+      "linkLabel": "View app",
+      "visual": "closelist"
+    },
+    {
+      "id": "weddingtracker",
+      "title": "WeddingTracker",
+      "category": "Experiments",
+      "status": "Earlier project",
+      "summary": "Keep guest conversations, invitations and RSVP follow-ups in one place.",
+      "detail": "A lightweight experiment in making wedding guest coordination easier to manage.",
+      "tags": [
+        "Guest pipeline",
+        "Communication",
+        "Web app"
+      ],
+      "url": "https://invite.vahiy.in/",
+      "linkLabel": "Visit tool",
+      "visual": "weddingtracker"
+    },
+    {
+      "id": "rapidseo",
+      "title": "RapidSEO Audit",
+      "category": "Experiments",
+      "status": "Earlier experiment",
+      "summary": "AI-assisted audits of landing page copy and conversion opportunities.",
+      "detail": "An experiment in translating website analysis into practical recommendations with an automated workflow.",
+      "tags": [
+        "AI",
+        "n8n",
+        "Conversion"
+      ],
+      "visual": "rapidseo"
+    }
+  ],
+  "ventures": [
+    {
+      "title": "Claps Learn",
+      "role": "Co-founder & CTO",
+      "period": "Since 2020",
+      "desc": "Live one-to-one online learning, with an emphasis on helping each child learn at their own pace. My work centers on research, technology, and personalized learning systems.",
+      "tags": [
+        "Education technology",
+        "Product strategy",
+        "Operations"
+      ],
+      "url": "https://clapslearn.com/about-us",
+      "linkLabel": "Meet the team",
+      "metrics": [
+        {
+          "value": "15,000+",
+          "label": "Students taught"
+        },
+        {
+          "value": "2,500+",
+          "label": "Tutors"
+        },
+        {
+          "value": "30+",
+          "label": "Countries"
+        }
+      ],
+      "note": "Company-reported figures · December 2026"
+    },
+    {
+      "title": "Base of Stars",
+      "role": "Founder",
+      "period": "Current work",
+      "desc": "A technology studio building software, automation and digital systems that remove unnecessary work from businesses.",
+      "tags": [
+        "Custom software",
+        "Workflow automation",
+        "Systems design"
+      ],
+      "url": "https://www.baseofstars.com/about",
+      "linkLabel": "Visit Base of Stars"
+    },
+    {
+      "title": "Skillvard / TeachUp",
+      "role": "Education & product",
+      "period": "2026",
+      "desc": "Practical learning experiences for educators, including online teaching skills and applied AI in Malayalam.",
+      "tags": [
+        "Teacher upskilling",
+        "Learning design",
+        "Applied AI"
+      ],
+      "url": "https://teachup.in/",
+      "linkLabel": "Explore TeachUp"
+    },
+    {
+      "title": "InviteStory",
+      "role": "Product & creative work",
+      "period": "Current work",
+      "desc": "Digital wedding invitation experiences that bring thoughtful design and technology together.",
+      "tags": [
+        "Creative technology",
+        "Digital products"
+      ],
+      "url": "https://www.invitestory.in/",
+      "linkLabel": "Explore InviteStory"
+    },
+    {
+      "title": "Pelago Consultants",
+      "role": "Founding Partner",
+      "period": "Since 2022",
+      "desc": "Working at the intersection of business consulting, financial compliance and digital systems.",
+      "tags": [
+        "Business consulting",
+        "Operations",
+        "Digital systems"
+      ]
+    },
+    {
+      "title": "Desgro Creatives",
+      "role": "Technology Consultant",
+      "period": "2023–2025",
+      "desc": "Earlier work on technology and structured delivery for creative and digital brand experiences.",
+      "tags": [
+        "Digital experiences",
+        "Creative operations"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "period": "2026",
+      "title": "More hands-on product building",
+      "role": "Education, software and creative technology",
+      "details": "Working on projects such as TeachUp, InviteStory, and NeatCV Studio while continuing to build learning and business systems."
+    },
+    {
+      "period": "Current work",
+      "title": "Base of Stars",
+      "role": "Founder",
+      "details": "Building custom software and automation around real operational problems."
+    },
+    {
+      "period": "2026",
+      "title": "Building in public",
+      "role": "VibeCon & practical experiments",
+      "details": "Joined other builders at VibeCon and shared experiments in conversational AI and a small ESP32 display that visualizes website chatbot interactions."
+    },
+    {
+      "period": "From 2024",
+      "title": "Edapt × IIT Madras Pravartak",
+      "role": "GenAI Educator & Product Manager",
+      "details": "Worked on practical generative AI education through the Applied AI Mastery Program, with a focus on workflows and responsible adoption."
+    },
+    {
+      "period": "2023–2025",
+      "title": "Desgro Creatives",
+      "role": "Technology Consultant",
+      "details": "Worked on technology and delivery for digital brand experiences."
+    },
+    {
+      "period": "Since 2022",
+      "title": "Pelago Consultants",
+      "role": "Founding Partner",
+      "details": "Exploring better systems for business consulting and compliance workflows."
+    },
+    {
+      "period": "2021–2023",
+      "title": "Pondicherry University",
+      "role": "MBA · Operations & Marketing",
+      "details": "Studied operations, marketing and business strategy. Qualified UGC NET in Management."
+    },
+    {
+      "period": "Since 2020",
+      "title": "Claps Learn",
+      "role": "Co-founder & CTO",
+      "details": "Co-founded a one-to-one online education platform in Kozhikode, focusing on technology and personalized learning."
+    },
+    {
+      "period": "2022–2024",
+      "title": "Magnolabs",
+      "role": "Project Manager",
+      "details": "Managed product and marketing projects, coordinating teams, timelines and digital systems."
+    },
+    {
+      "period": "2021",
+      "title": "CodeAce IT Solutions",
+      "role": "Video Creator",
+      "details": "Created explainer videos, digital product content and brand campaigns."
+    },
+    {
+      "period": "2019–2021",
+      "title": "Edapt",
+      "role": "Content Developer / Media Manager",
+      "details": "Developed educational resources and coordinated digital content and media."
+    },
+    {
+      "period": "2019",
+      "title": "CIGI",
+      "role": "Public Relations Coordinator",
+      "details": "Supported outreach, communication, events and stakeholder engagement."
+    },
+    {
+      "period": "2016–2020",
+      "title": "University of Calicut",
+      "role": "B.Sc Computer Science",
+      "details": "Built foundations in computer science, algorithms and web development."
+    }
+  ],
+  "educationAdditional": [
+    {
+      "title": "Annamalai University",
+      "degree": "Bachelor’s degree in Economics",
+      "period": "2019–2021"
+    }
+  ],
+  "reading": [
+    {
+      "title": "Website Questions People Keep Asking",
+      "url": "/blog/website-questions-people-keep-asking/"
+    },
+    {
+      "title": "AI Questions People Keep Asking",
+      "url": "/blog/ai-questions-people-keep-asking/"
+    }
+  ]
+}

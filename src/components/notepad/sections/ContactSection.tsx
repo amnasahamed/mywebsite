@@ -20,7 +20,7 @@ export const ContactSection: React.FC = () => {
           Good things start with a hello.
         </h2>
         <p className="text-xs md:text-sm opacity-80 leading-relaxed">
-          Got a project idea, want to collaborate on GenAI education, or just want to say hi? Write your note below and it will reach my primary inbox.
+          Want to discuss a product, education technology, automation, or a thoughtful collaboration? Leave me a note.
         </p>
       </div>
 
@@ -62,7 +62,7 @@ export const ContactSection: React.FC = () => {
               Note received
             </h3>
             <p className="text-xs md:text-sm opacity-80 max-w-md mx-auto leading-relaxed">
-              Thanks for reaching out. Your note has been delivered to Amnas's inbox. I'll get back to you shortly!
+              Thanks for reaching out. Your note has been submitted.
             </p>
           </div>
         ) : (

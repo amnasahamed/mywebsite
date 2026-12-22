@@ -1,20 +1,20 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Amnas Ahamed — A builder's notebook
 
-# Run and deploy your AI Studio app
+Personal portfolio at https://amnasahamed.com/. React + Vite.
 
-This contains everything you need to run your app locally.
+## Development
 
-View your app in AI Studio: https://ai.studio/apps/1f535b25-563e-4e0c-9ca7-220820322845
+```sh
+npm ci
+npm run dev
+npm run lint
+npm run build
+```
 
-## Run Locally
+## Update the public portfolio
 
-**Prerequisites:**  Node.js
+`src/content/portfolio.json` is the shared source for the homepage's current work, project gallery, ventures and journey. Edit the relevant record rather than rewriting the interface. Update `updated` when publishing a verified refresh. Keep public links, distinguish live products from experiments, and attribute any organization metrics. Do not include confidential information, customer records, private plans, contact details not already public, credentials or internal operational data.
 
+The existing authenticated GitHub MCP is sufficient for remote editorial updates: read the latest version of this file on main, update the intended fields, create a normal commit (or a review branch and pull request), and verify the build before publishing. No new anonymous or public write endpoint, GitHub token embedded in frontend code, or visitor-side write permission is necessary. Keep GitHub authentication in the MCP client. The site itself reads the statically bundled content.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Navigation and the scratchpad remain separate; scratchpad notes stay in the visitor's browser. Contact continues to use the existing form provider. Existing product subpages and assets are retained.

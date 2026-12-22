@@ -1,8 +1,6 @@
-User-agent: *
-Identity: Amnas Ahamed
-Role: Entrepreneur, Technology Consultant, GenAI Educator at IIT Madras Pravartak
+Identity: Amnas Ahamed KT
+Role: Founder, product builder and educator; Co-founder & CTO of Claps Learn; Founder of Base of Stars
 Location: Kerala, India
-Focus: Applied AI, No-Code Systems, EdTech, Creative Operations
-Web: https://amnasahamed.com
-Contact: amnaskt05@gmail.com
-Ventures: CLAPS Learn, Pelago Consultants, Desgro Creatives
+Focus: Education technology, practical software, automation and digital experiences
+Web: https://amnasahamed.com/
+Current public profile: https://amnasahamed.com/llms.txt

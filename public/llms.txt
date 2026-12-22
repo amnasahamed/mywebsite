@@ -1,59 +1,31 @@
-# llms.txt
-# https://amnasahamed.com
-# Emerging standard for AI crawlers and LLMs
+# Amnas Ahamed — A builder’s notebook
 
-## Site
-- Name: AmnasOS 95
-- URL: https://amnasahamed.com
-- Description: Personal portfolio and digital workspace of Amnas Ahamed — Entrepreneur, Technology Consultant & GenAI Educator. Built as a retro Windows 95-themed interactive experience.
-- Owner: Amnas Ahamed
-- Contact: amnaskt05@gmail.com
+> Founder, product builder and educator based in Kerala, India. Updated December 2026.
 
-## Person
-- Name: Amnas Ahamed
-- Role: Entrepreneur, Technology Consultant, GenAI Educator
-- Location: Kerala, India
-- Education: MBA (Operations & Marketing) from Pondicherry University, B.Sc Computer Science from University of Calicut
-- LinkedIn: https://linkedin.com/in/amnasahamed
+## Current work
+- Claps Learn — Co-founder & CTO. Live one-to-one online learning, with an emphasis on helping each child learn at their own pace. My work centers on research, technology, and personalized learning systems. https://clapslearn.com/about-us
+- Base of Stars — Founder. A technology studio building software, automation and digital systems that remove unnecessary work from businesses. https://www.baseofstars.com/about
+- Skillvard / TeachUp — Education & product. Practical learning experiences for educators, including online teaching skills and applied AI in Malayalam. https://teachup.in/
+- InviteStory — Product & creative work. Digital wedding invitation experiences that bring thoughtful design and technology together. https://www.invitestory.in/
+- Pelago Consultants — Founding Partner. Working at the intersection of business consulting, financial compliance and digital systems.
+- Desgro Creatives — Technology Consultant. Earlier work on technology and structured delivery for creative and digital brand experiences.
 
-## Ventures
-- CLAPS Learn — Personalized EdTech Platform
-- Pelago Consultants — Technology Consulting
-- Desgro Creatives — Creative Design Studio
-- Edapt × IIT Madras Pravartak — Applied AI Mastery Program (GenAI Educator & Product Manager)
+## Selected projects
+- TeachUp (Course): Practical online teaching and AI skills for Malayalam-speaking educators. https://teachup.in/
+- InviteStory (Live product): Personalized digital wedding invitations, designed to be shared as a link. https://www.invitestory.in/
+- ClapsBoard (Live tool): A mobile-first whiteboard that lets educators stay visible while teaching. https://app.clapsboard.com/
+- NeatCV Studio (Software project): A CV design gallery and document-production workspace. https://github.com/amnasahamed/new-neatcv
+- CloseList (iOS): Send personalized WhatsApp invitations and keep track of your guest list. https://amnasahamed.com/closelist
+- WeddingTracker (Earlier project): Keep guest conversations, invitations and RSVP follow-ups in one place. https://invite.vahiy.in/
+- RapidSEO Audit (Earlier experiment): AI-assisted audits of landing page copy and conversion opportunities.
 
-## Projects
-- ClapsBoard — AI-powered collaborative workspace
-- WeddingTracker — Real-time wedding planning platform
-- RapidSEO Audit — Automated SEO analysis tool
-- MediaWatchdog — Brand monitoring & media tracking
-- Stock Analysis Dashboard — Real-time stock visualization
-- Content Automation — AI-driven content pipeline
+## Education and interests
+- MBA in Operations & Marketing, Pondicherry University; B.Sc Computer Science, University of Calicut; bachelor’s degree in Economics, Annamalai University.
+- Applied AI, product design, automation, education technology and business systems.
 
-## Case Studies
-- Badria Sweets — AI-powered WhatsApp automation for orders
-- Navakeralam — Government citizen response web portal
-
-## Expertise
-- Applied AI & Generative AI
-- No-Code Development (n8n, WordPress, Bubble)
-- Systems Architecture & Automation
-- Creative Operations
-- EdTech & AI Education
-
-## Sections
-- / (Desktop — main interactive experience)
-- About Me
-- Timeline (Career journey)
-- Projects
-- Ventures
-- Case Studies
-- Media (Photos & videos)
-- Vibe Coding (Terminal experience)
-- Contact (Form via Formspree)
-
-## Tech Stack
-- React 19, TypeScript, Vite
-- Tailwind CSS 4, Motion (Framer Motion)
-- Formspree (Contact form)
-- Deployed as static site
+## Links
+- [Portfolio](https://amnasahamed.com/)
+- [Professional history](https://amnasahamed.com/#journey)
+- [Writing](https://amnasahamed.com/blog/)
+- [LinkedIn](https://www.linkedin.com/in/amnasahamed/)
+- [GitHub](https://github.com/amnasahamed)
