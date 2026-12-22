@@ -1,11 +1,8 @@
 import React, { useEffect } from 'react';
-import { Notepad } from './components/notepad/Notepad';
+import FounderPortfolio from './components/founder/FounderPortfolio';
 import { analytics } from './analytics';
 
 export default function App() {
-  useEffect(() => {
-    analytics.pageView();
-  }, []);
-
-  return <Notepad />;
+  useEffect(() => { analytics.pageView(); }, []);
+  return <FounderPortfolio />;
 }
