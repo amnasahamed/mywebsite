@@ -1,8 +1,4 @@
 import React, { useEffect } from 'react';
-import FounderPortfolio from './components/founder/FounderPortfolio';
+import EditorialPortfolio from './components/editorial/EditorialPortfolio';
 import { analytics } from './analytics';
-
-export default function App() {
-  useEffect(() => { analytics.pageView(); }, []);
-  return <FounderPortfolio />;
-}
+export default function App(){useEffect(()=>{analytics.pageView()},[]);return <EditorialPortfolio/>}
