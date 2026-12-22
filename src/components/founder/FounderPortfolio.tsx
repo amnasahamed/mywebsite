@@ -8,6 +8,8 @@ import data from '../../content/portfolio.json';
 import { ContactSection } from '../notepad/sections/ContactSection';
 import { ScratchpadSection } from '../notepad/sections/ScratchpadSection';
 import './founder.css';
+import './motion.css';
+import OrbitStage from './OrbitStage';
 
 type Project = typeof data.projects[number];
 const areas = ['All', ...new Set(data.projects.map(p => p.category))];
@@ -41,14 +43,25 @@ function ProjectCard({project,index}:{project:Project,index:number,key?:string})
 export default function FounderPortfolio() {
  const [filter,setFilter]=useState('All');
  const [more,setMore]=useState(false);
+ const scrollRef=React.useRef<HTMLDivElement>(null);
  const [menu,setMenu]=useState(false);
- const [dark,setDark]=useState(()=>{try{return localStorage.getItem('amnas-portfolio-theme')==='dark'||(!localStorage.getItem('amnas-portfolio-theme')&&localStorage.getItem('amnas-paper-theme')==='dark')}catch{return false}});
+ const [dark,setDark]=useState(()=>{try{return localStorage.getItem('amnas-motion-theme')!=='light'}catch{return false}});
  const [scratch,setScratch]=useState(window.location.hash==='#scratchpad');
- useEffect(()=>{try{localStorage.setItem('amnas-portfolio-theme',dark?'dark':'light')}catch{}},[dark]);
+ useEffect(()=>{try{localStorage.setItem('amnas-motion-theme',dark?'dark':'light')}catch{}},[dark]);
  useEffect(()=>{const onHash=()=>{setMenu(false);if(window.location.hash==='#scratchpad')setScratch(true)};window.addEventListener('hashchange',onHash);if(window.location.hash){requestAnimationFrame(()=>document.getElementById(window.location.hash.slice(1))?.scrollIntoView())}return()=>window.removeEventListener('hashchange',onHash)},[]);
+ useEffect(()=>{
+   const bar=scrollRef.current;let scheduled=0;const update=()=>{scheduled=0;const max=document.documentElement.scrollHeight-innerHeight;if(bar)bar.style.transform='scaleX('+Math.min(1,max>0?scrollY/max:0)+')'};
+   const onScroll=()=>{if(!scheduled)scheduled=requestAnimationFrame(update)};window.addEventListener('scroll',onScroll,{passive:true});window.addEventListener('resize',onScroll);update();
+   const mq=matchMedia('(prefers-reduced-motion: reduce)');
+   const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('fm-revealed');observer.unobserve(entry.target)}})},{threshold:.10});
+   if(!mq.matches)document.querySelectorAll('.fp-section-heading,.fp-project,.fp-venture,.fp-timeline article,.fp-articles a').forEach(el=>observer.observe(el));
+   return()=>{if(scheduled)cancelAnimationFrame(scheduled);window.removeEventListener('scroll',onScroll);window.removeEventListener('resize',onScroll);observer.disconnect()};
+ },[filter,more]);
+ const exploreArea=(category:string)=>{setFilter(category);setMore(true);window.location.hash='projects';requestAnimationFrame(()=>document.getElementById('projects')?.scrollIntoView())};
  const visible=data.projects.filter(p=>filter==='All'||p.category===filter);
  const shown=filter==='All'&&!more?visible.slice(0,4):visible;
- return <div className={'fp-shell'+(dark?' fp-dark':'')} id="about">
+ return <div className={'fp-shell fm-shell'+(dark?' fp-dark':'')} id="about">
+  <div className="fm-progress" aria-hidden="true"><div ref={scrollRef}/></div>
   <a className="fp-skip" href="#main-content">Skip to content</a>
   <header className="fp-header"><div className="fp-wrap fp-header-inner">
    <a className="fp-brand" href="#about" aria-label="Amnas Ahamed home"><span className="fp-mark">a<span>.</span></span><span>amnas<span className="fp-brand-accent">.</span></span></a>
@@ -58,22 +71,16 @@ export default function FounderPortfolio() {
   <main id="main-content">
    <section className="fp-wrap fp-hero" aria-labelledby="fp-name">
     <div className="fp-hero-left">
-     <div className="fp-kicker"><span className="fp-live"/> BUILDER / FOUNDER / EDUCATOR <span className="fp-kicker-index">01</span></div>
+     <div className="fp-kicker"><span className="fp-live"/> INDEPENDENT MIND / MULTIPLE VENTURES <span className="fp-kicker-index">2026</span></div>
      <h1 id="fp-name">Amnas<br/>Ahamed<span>.</span></h1>
-     <p className="fp-hero-tagline">I turn everyday problems into products.</p>
+     <p className="fp-hero-tagline">I build what’s missing<span>.</span></p>
      <p className="fp-hero-description">{data.profile.intro}</p>
      <div className="fp-hero-actions"><a className="fp-button fp-primary" href="#projects">Explore my work <ArrowDown size={19}/></a><a className="fp-button fp-outline" href="#contact">Let's talk <ArrowUpRight size={17}/></a></div>
-     <div className="fp-location"><MapPin size={15}/>{data.profile.location}<span>·</span><span>Building for everywhere.</span></div>
+     <div className="fp-location fm-person"><img src="/media/amnas_me.webp" alt="Portrait of Amnas Ahamed"/><div><strong>Rooted in Kerala. Curious about everything.</strong><span><MapPin size={13}/>{data.profile.location}</span></div></div>
     </div>
-    <div className="fp-hero-right">
-     <figure className="fp-portrait">
-       <div className="fp-portrait-grid" aria-hidden="true"/>
-       <img src="/media/amnas_me.webp" alt="Portrait of Amnas Ahamed" width="320" height="380" fetchPriority="high"/>
-       <figcaption><span>ROOTED IN KERALA.<br/>CURIOUS ABOUT EVERYTHING.</span><span>AA<span className="fp-accent">.</span></span></figcaption>
-     </figure>
-     <div className="fp-current"><div className="fp-current-head"><span className="fp-live"/> CURRENT FOCUS <span>{data.updated}</span></div><p>{data.profile.nowTitle}</p><div className="fp-focus-line"><span>01 Education</span><span>02 Products</span><span>03 Systems</span></div></div>
-    </div>
+    <div className="fp-hero-right"><OrbitStage onExplore={exploreArea}/></div>
    </section>
+   <div className="fm-strip" aria-hidden="true"><div className="fp-wrap"><span>BUILD <b>→</b> LEARN <b>→</b> ITERATE</span><span>EDUCATION · EXPERIENCES · SYSTEMS</span><span>KOZHIKODE / WORLDWIDE <b>↗</b></span></div></div>
    <section className="fp-wrap fp-work" id="projects">
      <div className="fp-section-heading"><div><span className="fp-overline">01 / SELECTED WORK</span><h2>Things I've built<span>.</span></h2></div><p>Practical products, real frustrations, and a few experiments along the way.</p></div>
      <div className="fp-filters" aria-label="Filter projects">{areas.map(area=><button key={area} type="button" aria-pressed={filter===area} onClick={()=>{setFilter(area);setMore(area!=='All')}}>{area}</button>)}</div>
